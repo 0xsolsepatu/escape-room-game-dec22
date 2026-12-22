@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Night Archivist — an escape room</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <header id="hud">
+    <div id="title">THE NIGHT ARCHIVIST</div>
+    <div id="clock" title="Time in the room">00:00</div>
+    <div id="locks" title="Locks opened">
+      <span id="lock-drawer" class="lock">DRAWER</span>
+      <span id="lock-safe" class="lock">SAFE</span>
+      <span id="lock-door" class="lock">DOOR</span>
+    </div>
+    <button id="hintBtn" type="button" hidden>Hint</button>
+    <button id="soundBtn" type="button" title="Toggle sound (M)">Sound on</button>
+    <button id="restartBtn" type="button" title="Restart (R)">Restart</button>
+  </header>
+  <div id="roomWrap">
+    <canvas id="room" width="1120" height="630"></canvas>
+    <div id="tooltip" hidden></div>
+    <section id="panel" hidden aria-live="polite"></section>
+  </div>
+  <footer id="bar">
+    <div id="inventory" aria-label="Inventory"><span class="invLabel">INVENTORY</span></div>
+    <p id="message">The archive door clicked shut behind you. Three locks, one room, no key in sight — yet.</p>
+  </footer>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
